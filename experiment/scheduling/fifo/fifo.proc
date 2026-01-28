@@ -1,0 +1,5 @@
+def process FIFO{
+ proctype P1(){}
+ proctype P2(){}
+}
+init {[{ P1()}]}

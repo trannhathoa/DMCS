@@ -1,0 +1,9 @@
+def process priority{
+ attribute{var byte priority;}
+ proctype P1(byte priority = 1){this.priority = priority;}
+ proctype P2(byte priority = 2){this.priority = priority;}
+ proctype P3(byte priority = 3){this.priority = priority;}
+ proctype P4(byte priority = 4){this.priority = priority;}
+}
+
+init { [{P1(), P2(), P3(), P4()}] }

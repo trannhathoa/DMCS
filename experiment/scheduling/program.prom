@@ -1,0 +1,46 @@
+active proctype P1(){
+ next:
+ if
+  ::(x<2)->x++; goto next;
+  ::(y<2)->y++; goto next;
+  ::(z<2)->z++; goto next;
+  ::(t<2)->t++; goto next;
+  ::skip;
+ fi;
+}
+
+active proctype P2(){
+ next:
+ if
+  ::(x<2)->x++; goto next;
+  ::(y<2)->y++; goto next;
+  ::(z<2)->z++; goto next;
+  ::(t<2)->t++; goto next;
+  ::skip;
+ fi;
+}
+
+
+
+active proctype P3(){
+ next:
+ if
+  ::(x<2)->x++; goto next;
+  ::(y<2)->y++; goto next;
+  ::(z<2)->z++; goto next;
+  ::(t<2)->t++; goto next;
+  ::skip;
+ fi;
+}
+
+active proctype P4(){
+ assert (x+y == z+t);
+ next:
+ if
+  ::(x<2)->x++; goto next;
+  ::(y<2)->y++; goto next;
+  ::(z<2)->z++; goto next;
+  ::(t<2)->t++; goto next;
+  ::skip;
+ fi;
+}
